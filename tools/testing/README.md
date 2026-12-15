@@ -88,9 +88,9 @@ python tools/testing/cheat.py autosave off             # no autosave during a te
 `python tools/testing/test_cheat.py` checks offline that every command builds Lua that compiles (CI runs it).
 
 ## Script Extender settings
-- Loot Advisor's item frames, map painting and tooltip lines need Script Extender v33 or newer; until v33 is a normal
-  release use the Devel channel (`ScriptExtenderUpdaterConfig.json` with `{"UpdateChannel": "Devel"}` in the game's
-  `bin` folder). The Devel build shows an "experimental version" dialog at every start: click Accept.
+- Loot Advisor's item frames, map painting and tooltip lines need Script Extender v33 or newer, which the normal
+  release is. To test against the Devel channel, put `ScriptExtenderUpdaterConfig.json` with
+  `{"UpdateChannel": "Devel"}` in the game's `bin` folder. The Devel build shows an "experimental version" dialog at every start: click Accept.
 - After a pak rebuild, loading a save shows the game's "Mod Verification" dialog: click Start Game.
 - Loading a save made with another mod list enabled shows "Different Mod Settings". A Yes there has loaded the save
   with every mod off, so `waitload.sh` stops at it unanswered (exit 3, with a screenshot): look at the dialog and
